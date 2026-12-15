@@ -30,6 +30,7 @@
     wget
     zip
     unzip
+    antigravity-cli
 
     # nix tooling
     nixfmt
@@ -37,6 +38,7 @@
 
     # compprog
     online-judge-tools
+
   ];
 
   programs.direnv = {
